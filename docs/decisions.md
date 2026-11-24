@@ -99,6 +99,17 @@ plans' left wing is the north end and the plans' top is east; building length 10
 room positions follow the plans' order and spacing; the doors are the north exit, the south-west main door and a
 south-east exit.
 
+## D30: Engineering stairs count 15 m per floor (implemented 2026-11-24, owner asked)
+
+The owner's route from the Samson Road Gate to EN 420 is: in through the CFAD door, the TYK west elevators up to
+4F, the bridge to EN 3F, then one floor of stairs to EN 4F. The app climbed all of EN's own stairs instead, because
+EN's stair flights counted 9 m each while every other building's count 15 m (the D20 rule: one floor of stairs is
+about 15 m of walking in time, one floor by elevator 6 m). EN's 12 flights now count 15 m too
+(`sql/tools/engineering-building.ps1`, `sql/04_engineering_building.sql`, and `sql/09_en_stairs_15m.sql` for an
+existing database; loaded into the owner's database 2026-11-24, backup
+`~/UENav/backup/uenav-before-en-stairs-15m-20261124-104539.sql`). The route is now 325 m by the elevator and bridge,
+333 m by EN's stairs. The stairs-only route still uses EN's stairs.
+
 ## D29: Undo for the whole admin app (implemented 2026-11-23, owner asked)
 
 UENav Admin has one **Undo** button in the top bar (and Ctrl+Z) on every page. It takes back the last change made

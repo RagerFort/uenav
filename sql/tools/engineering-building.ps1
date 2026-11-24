@@ -17,7 +17,7 @@ $ErrorActionPreference = "Stop"
 $PerMetre = 484 / 104.6          # map units per metre
 $X0 = 1346                # map x of the hallway centre line
 $Y0 = 118                 # map y of the north end
-$FlightM = 9.0            # walking metres for one floor of stairs
+$FlightM = 15.0           # metres one floor of stairs counts for (climbing time; same as TYK and Lucio Tan, D30)
 
 # floors: id in the database, number, name
 $Floors = @(
